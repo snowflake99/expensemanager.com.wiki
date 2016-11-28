@@ -1,1 +1,1 @@
-Installation and configuration of expensemanager.com
+Steps for installation and configuration of expensemanager.com on LAMP stack.
