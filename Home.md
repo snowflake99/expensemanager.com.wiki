@@ -1,15 +1,17 @@
-# Before You Begin
-1.  Update your system:
+# Install LAMP Stack on Ubuntu 16.04
 
-    `sudo apt-get update && sudo apt-get upgrade`
+## Before You Begin
+1.  First make sure that all your system packages are up-to-date by running these following apt-get commands in the terminal.
 
-# Apache
-## Install and Configure
-1.  Install Apache 2.4 from the Ubuntu repository:
+    `apt-get update`
 
-    `sudo apt-get install apache2`
-2.  
+    `apt-get upgrade`
 
+## Apache
+### Installing Apache on Ubuntu 16.04.
+1.  We will be installing Apache with apt-get, which is the default package manager for ubuntu. Your also required to install libapache2-mod-php module to work PHP with Apache2:
+
+    `apt-get install apache2 libapache2-mod-php`
 
 
 
